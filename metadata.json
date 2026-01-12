@@ -1,0 +1,7 @@
+{
+  "name": "GST Billing & Invoice Pro",
+  "description": "A production-ready GST billing and invoice management system for Indian small businesses, featuring customer/product management, automatic GST calculations (CGST/SGST/IGST), and PDF generation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
